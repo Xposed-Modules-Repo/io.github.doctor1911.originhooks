@@ -1,0 +1,89 @@
+# OriginHooks v3.1.1
+
+> **[Tiếng Việt](README.md)** · **[English](README_EN.md)**
+
+> ⚠️ **LƯU Ý**
+>
+> Ứng dụng can thiệp sâu vào hệ thống OriginOS qua LSPosed. **Một số tính năng có thể hoạt động khác nhau tùy dòng máy hoặc phiên bản ROM. Vui lòng tự chịu trách nhiệm khi sử dụng.**
+
+**OriginHooks** là bộ công cụ tổng hợp dành cho điện thoại **Vivo / iQOO chạy OriginOS 5 (Android 15) và OriginOS 6 (Android 16)**. Ứng dụng gom 26 tinh chỉnh hữu ích nhất vào một nơi duy nhất, giao diện gọn đẹp, hỗ trợ **Tiếng Việt, English, Русский, 简体中文** và bật/tắt áp dụng nhanh qua LSPosed.
+
+## Ảnh xem trước
+
+<p align="center">
+  <img src="screenshots/home.jpg" width="31%" alt="Trang chủ" />
+  <img src="screenshots/features.jpg" width="31%" alt="Tính năng" />
+  <img src="screenshots/settings.jpg" width="31%" alt="Cài đặt" />
+</p>
+
+## 26 tính năng chính
+
+### Giao diện, Đảo Island & Thông báo
+| # | Tính năng | Mô tả dễ hiểu | Hỗ trợ |
+| :-: | :--- | :--- | :-: |
+| 1 | **Đảo Nguyên Tử cho mọi app** *(Mới)* | Đưa thông báo, trình phát nhạc (YouTube, Spotify...), tiến trình tải, cuộc gọi và bộ đếm giờ lên Đảo Island; tự gom gọn không bị lặp 2 thẻ nhạc; nhận diện mã OTP để sao chép chỉ với 1 chạm; hiệu ứng bật nảy mượt kiểu OriginOS 7 (không làm nóng máy). | OS 5 & 6 |
+| 2 | **Quản lý bong bóng chat** *(Mới)* | Bật/tắt bong bóng chat cho toàn máy hoặc từng app; chặn lỗi bong bóng tự bật lại sau khi đã đóng; khắc phục lỗi thỉnh thoảng mất thông báo nổi hoặc mất biểu tượng trên thanh trạng thái. | OS 5 & 6 |
+| 3 | **Sửa số đếm thông báo trên biểu tượng** *(Mới)* | Hiển thị đúng số lượng thông báo chưa đọc trên icon ngoài màn hình chính cho mọi ứng dụng (Zalo, Telegram, Messenger...) thay vì bị đứng ở số 1 hoặc không hiện. | OS 5 & 6 |
+| 4 | **Chặn thông báo hệ thống** *(Fix)* | Mở khóa nút tắt thông báo của các ứng dụng hệ thống vốn bị ẩn và chặn triệt để các thông báo phiền (Chế độ nhà phát triển, USB, VPN, Không làm phiền...) không cho tự bật lại. | OS 5 & 6 |
+| 5 | **Khung Clipboard nổi** *(Fix)* | Hiện bảng xem trước và chỉnh sửa nhanh ngay khi sao chép văn bản; sửa lỗi mất chữ ở chế độ Sáng/Tối, chữ vừa mắt và nút Xong dễ bấm. | OS 5 & 6 |
+| 6 | **Hiển thị lưu lượng Wi-Fi & 4G/5G** | Xem trực tiếp lượng dữ liệu Wi-Fi và mạng di động đã dùng (theo ngày hoặc tháng) ngay trong Trung tâm điều khiển. | OS 5 & 6 |
+| 7 | **Chặn thông báo nổi theo từng app** | Chọn ứng dụng không được phép hiện thông báo trượt từ trên xuống khi đang dùng máy hoặc chơi game (vẫn giữ thông báo cuộc gọi). | OS 5 & 6 |
+| 8 | **Thông báo cuộc gọi thu gọn** | Biến màn hình cuộc gọi đến từ ứng dụng chat (Zalo, Messenger, Telegram...) thành thanh nhỏ gọn ở trên cùng, không che mất màn hình đang xem. | OS 5 & 6 |
+| 9 | **Cho phép chụp & quay màn hình** | Chụp ảnh và quay video màn hình ở những ứng dụng bình thường bị chặn hoặc đen màn hình. | OS 5 & 6 |
+| 10 | **Giữ hiển thị thao tác chạm** | Không bị tự tắt dấu chấm chạm khi dùng quay màn hình S-capture, hỗ trợ tự bật lại sau khi khởi động máy. | OS 5 & 6 |
+| 11 | **Tùy biến điểm chạm (TouchDot)** | Thay chấm tròn chạm mặc định bằng ảnh hoặc ảnh động GIF của riêng bạn (hỗ trợ tách nền tự động). | OS 5 & 6 |
+
+### Cử chỉ, Đa nhiệm & Trợ lý AI
+| # | Tính năng | Mô tả dễ hiểu | Hỗ trợ |
+| :-: | :--- | :--- | :-: |
+| 12 | **Circle to Search & Dịch trực tiếp** *(Fix)* | Khoanh tròn để tìm kiếm hoặc dịch văn bản ngay trên màn hình bằng cách giữ thanh điều hướng, vuốt góc hoặc giữ nút nguồn; sửa lỗi dịch bị nháy quay về chữ gốc. | OS 5 & 6 |
+| 13 | **Mở cửa sổ nhỏ cho mọi app & game** *(Mới)* | Cho phép mở dạng cửa sổ nổi (Mini Window) kể cả với các game hoặc ứng dụng vốn bị máy không hỗ trợ. | OS 5 & 6 |
+| 14 | **Mở nhiều cửa sổ nổi cùng lúc** | Mở đồng thời từ 2 đến 10 cửa sổ nhỏ thay vì bị giới hạn 1–2 cửa sổ như mặc định. | OS 5 & 6 |
+| 15 | **Ẩn khỏi đa nhiệm & chống đóng tất cả** *(Mới)* | Giấu ứng dụng đã chọn khỏi màn hình đa nhiệm nhưng vẫn cho chạy ngầm bình thường, và không bị đóng khi bấm nút Xóa tất cả. | OS 5 & 6 |
+| 16 | **Tùy chỉnh nút AI** | Đổi tác vụ của phím/nút AI sang mở Lịch sử thông báo, Cài đặt nhanh hoặc mở thẳng một ứng dụng bất kỳ bạn chọn. | OS 5 & 6 |
+| 17 | **Bàn làm việc Origin (Workbench)** | Mở khóa chế độ đa nhiệm chia khung kiểu máy gập ngay trên điện thoại thanh thường. | OS 6 |
+
+### Thông báo đẩy, Bảo mật & Tối ưu ROM nội địa
+| # | Tính năng | Mô tả dễ hiểu | Hỗ trợ |
+| :-: | :--- | :--- | :-: |
+| 18 | **FCMFix — Sửa chậm thông báo** *(Fix)* | Giúp nhận tin nhắn và cuộc gọi đến kịp thời từ Messenger, Zalo, Telegram... mà không cần giữ app chạy nặng nền (tiết kiệm pin) và vẫn giữ trọn 3/3 chứng nhận Google Play Integrity. | OS 5 & 6 |
+| 19 | **Tùy chỉnh hạn nhập lại mật khẩu** *(Mới)* | Tùy chỉnh chu kỳ 3 ngày bắt nhập lại mật khẩu mở khóa hoặc cho phép dùng vân tay sau khi khởi động lại mềm (có bảng cảnh báo kỹ trước khi bật). | OS 5 & 6 |
+| 20 | **Tắt dịch vụ thu thập dữ liệu Vivo** *(Fix)* | Tắt các tiến trình đo lường/chạy ngầm của Vivo để máy nhẹ hơn và giữ nguyên trạng thái tắt (không để `vivo.abe` tự chạy lại). | OS 5 & 6 |
+| 21 | **Tắt chặn mạng nền khi tắt màn hình** | Giữ kết nối mạng ổn định cho các ứng dụng tải file hoặc đồng bộ khi khóa màn hình. | OS 5 & 6 |
+| 22 | **Mở khóa dịch vụ Google (CN GMS)** | Kích hoạt sẵn hỗ trợ Google Play / GMS trên ROM nội địa mà không cần flash thêm module riêng. | OS 5 & 6 |
+| 23 | **Chặn cập nhật hệ thống (OTA)** | Ngăn máy tự kiểm tra, tải về hoặc nhắc cập nhật phần mềm Vivo ngoài ý muốn. | OS 5 & 6 |
+| 24 | **Mở khóa Launcher bên thứ 3** | Cho phép đặt Nova, Lawnchair, Niagara... làm màn hình chính mặc định trên ROM nội địa. | OS 5 & 6 |
+| 25 | **Chặn chuyển hướng V-Appstore** | Giữ liên kết tải ứng dụng mở đúng Google Play và bỏ qua các cảnh báo phiền của ROM nội địa. | OS 5 & 6 |
+| 26 | **Chặn tự khởi động lại ngầm** | Ngăn máy tự khởi động lại lúc nửa đêm hoặc khi không dùng lâu — rất hữu ích để không bị mất TempRoot. | OS 5 & 6 |
+
+## Tiện ích đi kèm trong ứng dụng
+
+- **Sao lưu & Khôi phục cấu hình (JSON)** *(Mới)*: xuất toàn bộ công tắc tính năng, danh sách app tùy chỉnh và cài đặt giao diện ra tệp JSON, khôi phục 1 chạm và đồng bộ ngay sang LSPosed (rất tiện khi cài lại hoặc chuyển sang bản kho LSPosed).
+- **Chỉnh cỡ hiển thị (DPI) riêng cho OriginHooks** (`75%–125%`) mà không làm thay đổi kích thước chữ toàn máy.
+- **Tự động báo khi có bản mới trên GitHub** ngay ở Trang chủ (có thể tắt/bật trong Cài đặt).
+- **Nhãn `Mới` / `Fix` thông minh**: tự động biến mất sau khi bạn bấm vào xem hoặc tùy chỉnh tính năng đó.
+- **Mục triển khai Module TempRoot**: khu vực riêng trong Cài đặt hỗ trợ chép module vào `/data/adb/modules` (khi có quyền root).
+
+## Cách cài đặt & sử dụng
+
+> **Lưu ý khi nâng cấp từ bản `v3.1.0-beta` trở về trước**: Từ bản `v3.1.1`, tên gói ứng dụng đã đổi sang `io.github.doctor1911.originhooks` và dùng khóa ký cố định để phát hành trên kho LSPosed. Hãy vào **Cài đặt → Sao lưu & Khôi phục** trên bản `v3.1.0-beta` để xuất tệp JSON, gỡ bản cũ, cài bản mới, bật lại trong LSPosed rồi **Khôi phục** tệp JSON chỉ với 1 chạm.
+
+1. Tải và cài đặt file APK mới nhất tại mục **[Releases](https://github.com/Doctor1911/OriginHooks/releases)**.
+2. Mở **LSPosed**, bật **OriginHooks** và giữ nguyên các ứng dụng được chọn sẵn (nhớ tích thêm `com.vivo.musicwidgetmix` nếu dùng Đảo nhạc; **không cần tích Dịch vụ Google Play / GMS** để giữ Play Integrity).
+3. Khởi động lại máy (hoặc **Khởi động lại mềm**) một lần.
+4. Mở **OriginHooks** → chọn tab **Tính năng** → bật công tắc và chạm vào tên tính năng để tùy chỉnh chi tiết.
+
+## Cảm ơn & Nguồn tham khảo
+
+OriginHooks được phát triển và tổng hợp ý tưởng từ nhiều dự án cộng đồng tuyệt vời:
+- **[OriginCTS](https://github.com/bonelag/origincts)** (bonelag) — Circle to Search & dịch trực tiếp
+- **NeOrigin** (nefanizzz) — Hỗ trợ Đảo Nguyên Tử & trình phát nhạc bên thứ 3
+- **DynamicAperture** — Ý tưởng mã OTP 1 chạm trên Đảo
+- **MiCTS**, **FCMFix**, **FuckWB**, **Vivo Tool**, **Mooga**
+- **[Miuix](https://github.com/compose-miuix-ui/miuix)** (YuKongA), **[DexKit](https://github.com/LuckyPray/DexKit)** (LuckyPray)
+
+## Tác giả & Đóng góp
+
+- **Tác giả**: Đoctor ([@The_Doctor_N](https://t.me/The_Doctor_N))
+- **Đồng phát triển**: Antigravity AI (Google DeepMind)
+- **Trang dự án**: [https://github.com/Doctor1911/OriginHooks](https://github.com/Doctor1911/OriginHooks)
