@@ -1,99 +1,99 @@
-# OriginHooks v3.4.4
+# OriginHooks v3.4.6
 
-> **[Tiếng Việt](README.md)** · **[English](README_EN.md)**
+> **[English](https://github.com/Doctor1911/OriginHooks/blob/main/README_EN.md)** · **[Tiếng Việt](https://github.com/Doctor1911/OriginHooks/blob/main/README.md)**
 
-> ⚠️ **LƯU Ý**
+> ⚠️ **DISCLAIMER**
 >
-> Ứng dụng can thiệp sâu vào hệ thống OriginOS qua LSPosed. **Đã test thực tế trên iQOO Neo 10 Pro+ (OriginOS 6). Những điện thoại khác hoặc OriginOS 5 có thể sẽ không hoạt động như mong muốn. Vui lòng tự chịu trách nhiệm khi sử dụng.**
+> This app modifies OriginOS system behavior via LSPosed. **Tested on iQOO Neo 10 Pro+ (OriginOS 6). Other devices or OriginOS 5 may not work as expected. Please use at your own risk.**
 
-**OriginHooks** là bộ công cụ tổng hợp dành cho điện thoại **Vivo / iQOO chạy OriginOS 5 (Android 15) và OriginOS 6 (Android 16)**. Ứng dụng gom 32 tinh chỉnh hữu ích nhất vào một nơi duy nhất, giao diện gọn đẹp, hỗ trợ **Tiếng Việt, English, Русский, 简体中文** và bật/tắt áp dụng nhanh qua LSPosed.
+**OriginHooks** is an all-in-one customization hub for **Vivo / iQOO phones running OriginOS 5 (Android 15) and OriginOS 6 (Android 16)**. It brings **37 core tweaks**, built-in extra hooks, and 6 TempRoot modules together in a clean Miuix interface with **12 languages** (**Vietnamese, English, Simplified Chinese, Traditional Chinese, Russian, Ukrainian, Indonesian, Thai, Spanish, Portuguese, Japanese, Korean**) and LSPosed Hot Reload support.
 
-## Ảnh xem trước
+## Previews
 
 <p align="center">
-  <img src="screenshots/home.jpg" width="31%" alt="Trang chủ" />
-  <img src="screenshots/features.jpg" width="31%" alt="Tính năng" />
-  <img src="screenshots/settings.jpg" width="31%" alt="Cài đặt" />
+  <img src="https://raw.githubusercontent.com/Xposed-Modules-Repo/io.github.doctor1911.originhooks/main/screenshots/home.jpg" width="31%" alt="Home" />
+  <img src="https://raw.githubusercontent.com/Xposed-Modules-Repo/io.github.doctor1911.originhooks/main/screenshots/features.jpg" width="31%" alt="Features" />
+  <img src="https://raw.githubusercontent.com/Xposed-Modules-Repo/io.github.doctor1911.originhooks/main/screenshots/settings.jpg" width="31%" alt="Settings" />
 </p>
 
-## 32 tính năng chính
+## 37 Core Features
 
-### Giao diện, Đảo Island & Thông báo
-| # | Tính năng | Mô tả dễ hiểu | Hỗ trợ |
+### UI, Atomic Island & Notifications
+| # | Feature | What it does | Support |
 | :-: | :--- | :--- | :-: |
-| 1 | **Đảo Nguyên Tử cho mọi app** | Đưa thông báo, trình phát nhạc (YouTube, Spotify...), tiến trình tải, cuộc gọi và bộ đếm giờ lên Đảo Island; tự gom gọn không bị lặp 2 thẻ nhạc; nhận diện mã OTP để sao chép chỉ với 1 chạm; hiệu ứng bật nảy mượt kiểu OriginOS 7; tối ưu giảm tải khởi động lại mềm SystemUI trên LSPosed mới. | OS 5 & 6 |
-| 2 | **Quản lý bong bóng chat** | Bật/tắt bong bóng chat cho toàn máy hoặc từng app; chặn lỗi bong bóng tự bật lại sau khi đã đóng; khắc phục lỗi thỉnh thoảng mất thông báo nổi hoặc mất biểu tượng trên thanh trạng thái. | OS 5 & 6 |
-| 3 | **Sửa số đếm thông báo trên biểu tượng** | Hiển thị đúng số lượng thông báo chưa đọc trên icon ngoài màn hình chính cho mọi ứng dụng (Zalo, Telegram, Messenger...) thay vì bị đứng ở số 1 hoặc không hiện; hỗ trợ đầy đủ cả `DesktopIconProvider` / `NotificationOpsManager` trên OriginOS 5 và `supportBadge` trên OriginOS 6. | OS 5 & 6 |
-| 4 | **Chặn thông báo hệ thống** | Mở khóa nút tắt thông báo của các ứng dụng hệ thống vốn bị ẩn và chặn triệt để các thông báo phiền (Chế độ nhà phát triển, USB, VPN, Không làm phiền...) không cho tự bật lại. | OS 5 & 6 |
-| 5 | **Khung Clipboard nổi** | Hiện bảng xem trước và chỉnh sửa nhanh ngay khi sao chép văn bản; sửa lỗi mất chữ ở chế độ Sáng/Tối, chữ vừa mắt và nút Xong dễ bấm. | OS 5 & 6 |
-| 6 | **Hiển thị lưu lượng Wi-Fi & 4G/5G** | Xem trực tiếp lượng dữ liệu Wi-Fi và mạng di động đã dùng (theo ngày hoặc tháng) ngay trong Trung tâm điều khiển. | OS 5 & 6 |
-| 7 | **Chặn thông báo nổi theo từng app** | Chọn ứng dụng không được phép hiện thông báo trượt từ trên xuống khi đang dùng máy hoặc chơi game (vẫn giữ thông báo cuộc gọi). | OS 5 & 6 |
-| 8 | **Thông báo cuộc gọi thu gọn** | Biến màn hình cuộc gọi đến từ ứng dụng chat (Zalo, Messenger, Telegram...) thành thanh nhỏ gọn ở trên cùng, không che mất màn hình đang xem. | OS 5 & 6 |
-| 9 | **Cho phép chụp & quay màn hình** | Chụp ảnh và quay video màn hình ở những ứng dụng bình thường bị chặn hoặc đen màn hình. | OS 5 & 6 |
-| 10 | **Giữ hiển thị thao tác chạm** | Không bị tự tắt dấu chấm chạm khi dùng quay màn hình S-capture, hỗ trợ tự bật lại sau khi khởi động máy. | OS 5 & 6 |
-| 11 | **Tùy biến điểm chạm (TouchDot)** | Thay chấm tròn chạm mặc định bằng ảnh hoặc ảnh động GIF của riêng bạn (hỗ trợ tách nền tự động). | OS 5 & 6 |
-| 12 | **Giữ thông báo trên màn hình khoá** | Không bị tự ẩn thông báo khỏi màn hình khoá sau khi mở máy hoặc khi kéo thanh trạng thái xuống xem (sửa tương thích bộ lọc `unseenNotifFilter` R8 trên OriginOS 6); hỗ trợ gom gọn vào bong bóng "N thông báo" gốc của Vivo. | OS 5 & 6 |
-| 13 | **Tùy biến thanh trạng thái (2 dòng & mở rộng)** | Mở rộng chiều cao riêng cho dọc (`0 → +12dp`) & ngang (`0 → +14dp`), chỉnh cỡ đồng hồ (`75–140%`, sửa lỗi phình chữ khi cài đè Hot Reload) & icon phải (`75–130%`), hiện **% pin chi tiết (`.xx%`)**, dương/âm lịch Việt Nam, tên riêng, giây đồng hồ, nhiệt độ/công suất pin (`W`/`mA`, giữ đúng dấu `+` khi chạm 100% vẫn còn nạp dòng); tùy chỉnh độc lập **Trái \| Phải \| Khóa (Trái)** với bảng màu HSV & sóng chữ RGB 60 FPS mượt. | OS 5 & 6 |
-| 14 | **Nháy đèn Flash khi có thông báo** | Mở rộng nháy đèn flash camera sau cho mọi ứng dụng bên thứ 3 (Zalo, Telegram, Messenger...) hoặc chọn riêng từng app trên Android 15/16 (OriginOS 5 & 6) cùng nút **Gửi thông báo thử đến hệ thống**, chỉnh số lần nháy (`1–6`), tốc độ (`100–500ms`), chỉ nháy khi tắt màn hình, tôn trọng Không làm phiền & tự tránh khi đang dùng camera/đèn pin. | OS 5 & 6 |
-| 15 | **Thông tin thời gian thực ROG (Game HUD)** | Hiển thị bảng thông số chơi game phong cách ROG Phone với **11 công tắc tách riêng từng thông số** (**FPS, CPU %, Xung CPU, GPU %, Xung GPU, Nhiệt CPU, Nhiệt pin, Pin %, Dòng/Công suất pin, RAM, Thời gian `HH:mm:ss`**), chỉnh tỷ lệ xuống **`60%–130%`** & chu kỳ cập nhật mượt **`0.5s–3.0s`** (bước `0.1s`), không cần root; tích hợp nút **ROG Info** ngay trong **Công cụ trò chơi** của GameCube. | OS 5 & 6 |
+| 1 | **Atomic Island for All Apps** *(Fix)* | Show notifications, 3rd-party music players (YouTube, Spotify, Metrolist...), downloads, calls, and timers on Atomic Island; fixes duplicate media notification cards on both OriginOS 5 & 6; 1-tap OTP copy; smooth OriginOS 7 spring animations. | OS 5 & 6 |
+| 2 | **Chat Bubbles Control** | Turn chat bubbles on/off globally or per app; stop dismissed bubbles from popping back up; fix missing Heads-Up banners and status bar icons. | OS 5 & 6 |
+| 3 | **Accurate App Icon Badges** | Show the real unread notification count on home screen app icons for all apps on both OriginOS 5 & 6. | OS 5 & 6 |
+| 4 | **System Notification Filter** | Unlock hidden notification toggles for system apps and permanently silence annoying system alerts (Developer Mode, USB, VPN, DND...). | OS 5 & 6 |
+| 5 | **Floating Clipboard Preview** | Preview and quickly edit copied text with a clean overlay that stays readable in both Dark and Light mode. | OS 5 & 6 |
+| 6 | **Wi-Fi & Mobile Data Usage** | View daily or monthly Wi-Fi and cellular data usage right inside Control Center. | OS 5 & 6 |
+| 7 | **Per-App Heads-Up Blocker** | Stop selected apps from dropping floating banners over your screen while keeping call alerts intact. | OS 5 & 6 |
+| 8 | **Compact Call Banner** | Turn incoming VoIP calls (Zalo, Messenger, Telegram...) into a compact top banner instead of taking over the screen. | OS 5 & 6 |
+| 9 | **Allow Screenshots & Recording** | Take screenshots and screen recordings inside apps that normally block them (`FLAG_SECURE`). | OS 5 & 6 |
+| 10 | **Keep Show Touches** | Prevent S-capture screen recording from turning off touch indicators, with auto-enable on boot / soft reboot. | OS 5 & 6 |
+| 11 | **Custom Touch Pointer (TouchDot)** | Replace the default touch circle with your own image or animated GIF (with automatic background removal). | OS 5 & 6 |
+| 12 | **Keep Notifications on Lockscreen** | Keep unread notifications on the lock screen even after unlocking or pulling down the shade; optionally folded into Vivo's native "N notifications" pill. | OS 5 & 6 |
+| 13 | **Custom Status Bar (2-Line, Marquee & Expand)** | Expand height separately for portrait & landscape, resize clock & icons, show **live decimal battery percent (`.xx%`)**, solar/Vietnamese lunar dates, clock seconds, battery temp/power (`W`/`mA`), **live FPS**, 60 FPS RGB text wave, and a **scrolling Marquee strip directly below the status bar** without expanding status bar height (configurable `5–150 dp/s` speed, independent RGB speed, LTR/RTL direction, auto-hide on lockscreen). | OS 5 & 6 |
+| 14 | **Camera Flash Notification** | Blink the rear camera flash for incoming notifications from all or selected 3rd-party apps with blink count, speed, screen-off-only, and DND options. | OS 5 & 6 |
+| 15 | **ROG Real-Time Info (Game HUD)** *(Fix)* | ROG Phone-style live gaming overlay with **11 independent metric toggles** (**FPS, CPU %, CPU GHz, GPU %, GPU MHz, CPU Temp, Battery Temp, Battery %, Battery Power/mA, RAM, Live Clock**), fixed live FPS readout on OriginOS 6, zero root; integrated **ROG Info** tile inside GameCube. | OS 5 & 6 |
+| 16 | **Disable HDR / XDR Brightness Boost** | Stop the screen from suddenly blinding you on Ultra HDR photos or HDR videos (TikTok, Facebook, YouTube, Gallery...) while preserving outdoor HBM. | OS 5 & 6 |
+| 17 | **Scramble Lockscreen PIN Pad** | Randomize `0–9` keypad digits on every unlock, with optional reshuffle on wrong PIN and `1–3s` periodic auto-shuffle. | OS 5 & 6 |
 
-### Cử chỉ, Đa nhiệm & Trợ lý AI
-| # | Tính năng | Mô tả dễ hiểu | Hỗ trợ |
+### Gestures, Multitasking & AI
+| # | Feature | What it does | Support |
 | :-: | :--- | :--- | :-: |
-| 16 | **Circle to Search & Dịch trực tiếp** *(Fix)* | Khoanh tròn để tìm kiếm hoặc dịch văn bản ngay trên màn hình bằng cách giữ thanh điều hướng, vuốt góc hoặc giữ nút nguồn; sửa lỗi dịch bị nháy quay về chữ gốc và sửa lỗi đăng ký `PointerEventListener` vuốt góc trong `system_server`. | OS 5 & 6 |
-| 17 | **Mở cửa sổ nhỏ cho mọi app & game** | Cho phép mở dạng cửa sổ nổi (Mini Window) kể cả với các game hoặc ứng dụng vốn bị máy không hỗ trợ. | OS 5 & 6 |
-| 18 | **Mở nhiều cửa sổ nổi cùng lúc** | Mở đồng thời từ 2 đến 10 cửa sổ nhỏ thay vì bị giới hạn 1–2 cửa sổ như mặc định. | OS 5 & 6 |
-| 19 | **Ẩn khỏi đa nhiệm & chống đóng tất cả** | Giấu ứng dụng đã chọn khỏi màn hình đa nhiệm nhưng vẫn cho chạy ngầm bình thường, và không bị đóng khi bấm nút Xóa tất cả. | OS 5 & 6 |
-| 20 | **Tùy chỉnh nút AI** | Đổi tác vụ của phím/nút AI sang mở Lịch sử thông báo, Cài đặt nhanh hoặc mở thẳng một ứng dụng bất kỳ bạn chọn. | OS 5 & 6 |
-| 21 | **Bàn làm việc Origin (Workbench)** *(Fix)* | Mở khóa chế độ đa nhiệm chia khung kiểu máy gập ngay trên điện thoại thanh thường; thêm tùy chọn **Giữ app thanh bên chạy ngầm (Multi-Resume)** (ngăn `Task.setForceInvisible` tạm dừng app khi chuyển thẻ), khóa bố cục Trên–Dưới không bị quay về cột trái khi bấm đổi app, và sửa lỗi crash `SystemUI` (`VivoMultiTaskPointInfo` null) trên các máy thanh OriginOS 6. | OS 6 |
+| 18 | **Status Bar Double-Tap (Left / Right)** *(New)* | Independent Left and Right double-tap zones on the status bar: lock screen, screenshot, screen record, flashlight, or launch any app / specific **Activity**; works seamlessly even while Atomic Island is showing music. | OS 5 & 6 |
+| 19 | **Circle to Search & Live Translate** | Circle anything on screen to search or live-translate via nav-bar hold, corner swipe, or power button. | OS 5 & 6 |
+| 20 | **Small Window for All Apps & Games** | Open any app or game in a floating mini-window, even if not natively whitelisted. | OS 5 & 6 |
+| 21 | **Multiple Floating Windows** | Run 2 to 10 floating windows simultaneously instead of being capped at 1–2. | OS 5 & 6 |
+| 22 | **Hide from Recents & Protect from Kill All** | Keep selected apps running silently in the background while hidden from Recents and protected from "Clear All". | OS 5 & 6 |
+| 23 | **Customize AI Button** | Remap the AI button to Notification History, quick settings, or any app / specific **Activity**. | OS 5 & 6 |
+| 24 | **Origin Workbench** | Unlock the foldable-style multi-window workspace on bar phones, with Multi-Resume side apps and Top-Bottom layout lock. | OS 6 |
 
-### Thông báo đẩy, Bảo mật & Tối ưu ROM nội địa
-| # | Tính năng | Mô tả dễ hiểu | Hỗ trợ |
+### Push Notifications, Security & CN ROM Fixes
+| # | Feature | What it does | Support |
 | :-: | :--- | :--- | :-: |
-| 22 | **FCMFix — Sửa chậm thông báo** | Giúp nhận tin nhắn và cuộc gọi đến kịp thời từ Messenger, Zalo, Telegram... mà không cần giữ app chạy nặng nền (tiết kiệm pin) và vẫn giữ trọn 3/3 chứng nhận Google Play Integrity. | OS 5 & 6 |
-| 23 | **Tùy chỉnh hạn nhập lại mật khẩu** | Tùy chỉnh chu kỳ 3 ngày bắt nhập lại mật khẩu mở khóa hoặc cho phép dùng vân tay sau khi khởi động lại mềm (có bảng cảnh báo kỹ trước khi bật). | OS 5 & 6 |
-| 24 | **Tắt dịch vụ thu thập dữ liệu Vivo** | Tắt các tiến trình đo lường/chạy ngầm của Vivo để máy nhẹ hơn và giữ nguyên trạng thái tắt (không để `vivo.abe` tự chạy lại). | OS 5 & 6 |
-| 25 | **Tắt chặn mạng nền khi tắt màn hình** | Giữ kết nối mạng ổn định cho các ứng dụng tải file hoặc đồng bộ khi khóa màn hình. | OS 5 & 6 |
-| 26 | **Mở khóa dịch vụ Google (CN GMS)** | Kích hoạt sẵn hỗ trợ Google Play / GMS trên ROM nội địa mà không cần flash thêm module riêng. | OS 5 & 6 |
-| 27 | **Chặn cập nhật hệ thống (OTA)** | Ngăn máy tự kiểm tra, tải về hoặc nhắc cập nhật phần mềm Vivo ngoài ý muốn. | OS 5 & 6 |
-| 28 | **Mở khóa Launcher bên thứ 3** | Cho phép đặt Nova, Lawnchair, Niagara... làm màn hình chính mặc định trên ROM nội địa. | OS 5 & 6 |
-| 29 | **Chặn chuyển hướng V-Appstore** | Giữ liên kết tải ứng dụng mở đúng Google Play và bỏ qua các cảnh báo phiền của ROM nội địa. | OS 5 & 6 |
-| 30 | **Chặn tự khởi động lại ngầm** | Ngăn máy tự khởi động lại lúc nửa đêm hoặc khi không dùng lâu — rất hữu ích để không bị mất TempRoot. | OS 5 & 6 |
-| 31 | **Phát nhiều âm thanh cùng lúc** | Cho phép nhiều ứng dụng phát nhạc và video song song mà không tự dừng nhau (ví dụ: nghe nhạc nền khi lướt video Facebook, TikTok hoặc chơi game), vẫn hỗ trợ tự tạm dừng khi có cuộc gọi & báo thức. | OS 5 & 6 |
+| 25 | **Clean Stock Package Installer** *(New)* | Routes straight to the clean AOSP installer embedded in Vivo's `PackageInstaller` — skipping slow deep-security scan, unregistered-app warnings, Super Guard upsell popups, and V-Appstore banners. | OS 5 & 6 |
+| 26 | **Keep Accessibility Permanently On** *(Fix)* | Prevent OriginOS from disabling Accessibility permissions when swiping apps away, auto-rebind killed services (~1.5s), and survive TempRoot → soft reboot. | OS 5 & 6 |
+| 27 | **FCMFix — Reliable Push Alerts** | Deliver timely messages and calls from Messenger, Telegram, Zalo... with lower battery drain and intact Google Play Integrity. | OS 5 & 6 |
+| 28 | **Lockscreen Password Timeout** | Customize the 3-day mandatory password prompt (`1–365` days) or allow fingerprint unlock after a soft reboot. | OS 5 & 6 |
+| 29 | **Vivo Telemetry & Privacy Control** | Disable unwanted Vivo background telemetry services (`vivo.abe`...) and prevent auto re-enabling. | OS 5 & 6 |
+| 30 | **Keep Background Network Alive** | Prevent OriginOS from cutting off background downloads or sync when the screen turns off. | OS 5 & 6 |
+| 31 | **Unlock CN GMS** | Enable full Google Play Services support on Chinese OriginOS ROMs without a separate ZIP module. | OS 5 & 6 |
+| 32 | **Block Vivo OTA Updates** | Stop automatic system update checks, downloads, and update nags. | OS 5 & 6 |
+| 33 | **Unlock 3rd-Party Launchers** | Use Nova, Lawnchair, Niagara, or other custom launchers as default on CN ROMs. | OS 5 & 6 |
+| 34 | **Block V-Appstore Redirects** | Open store links directly in Google Play and skip annoying CN ROM popups. | OS 5 & 6 |
+| 35 | **Block Silent Auto-Reboot** | Prevent overnight or idle auto-reboots so you don't lose TempRoot sessions. | OS 5 & 6 |
+| 36 | **Multi-App Audio Playback** | Play audio from multiple apps at the same time while still pausing cleanly for phone calls & alarms. | OS 5 & 6 |
 
-### Sạc & Bảo vệ pin
-| # | Tính năng | Mô tả dễ hiểu | Hỗ trợ |
+### Charging & Battery Protection
+| # | Feature | What it does | Support |
 | :-: | :--- | :--- | :-: |
-| 32 | **Cấp nguồn trực tiếp tự động (Auto Direct-Drive)** | Hook trực tiếp trong `BatteryService` của `system_server` (chạy hoàn toàn tự động ngay cả khi đóng hẳn OriginHooks); tự kích hoạt khi pin chạm mốc tùy chỉnh (`20%–100%`) và sạc lại khi tụt theo khoảng (`1%–10%`). Hỗ trợ 2 chế độ phần cứng: **Cấp nguồn trực tiếp** (`disable_charge=1`, dòng vào pin `~0mA`, giữ nguyên % pin) hoặc **Ngắt hẳn nguồn vào từ củ sạc** (`keep_chg_soc` / `input_suspend`, pin tụt tự nhiên rồi mới sạc bù); có nút mở quyền phần cứng `su` 1 chạm & tự giữ sau soft-reboot. | OS 5 & 6 |
+| 37 | **Auto Direct-Drive / Bypass Charging** *(Fix)* | Hooks `BatteryService` inside `system_server`: automatic hardware bypass by target % or time schedules (**Direct Drive** `disable_charge=1` `~0mA` or **Input Suspend**); **linked directly to OriginOS's native Bypass Charge switch** in Quick Settings & GameCube with a configurable gaming target slider (`50%–80%`, default `60%`). | OS 5 & 6 |
 
-## Tiện ích đi kèm trong ứng dụng
+## App Extras
 
-- **Tab "Khác" (Kho APK & Module TempRoot)**: gồm mục tải theo yêu cầu từ GitHub cho **GameCube Unlock** cùng **5 module TempRoot đã Việt hóa sẵn** (`VR.ko Killer`, `ViPER4Android AIDL Vivo Fix` kèm link tải APK, `Charge Boost V2463A`, `Thermal Killer v2.9 Unlock CPU/GPU`, `KernelSU AntiMagica Fix`), hỗ trợ triển khai trực tiếp vào `/data/adb/modules` (`su`) hoặc xuất file ZIP ra thư mục `Download/`.
-- **Sao lưu & Khôi phục cấu hình (JSON)**: xuất toàn bộ công tắc tính năng, danh sách app tùy chỉnh và cài đặt giao diện ra tệp JSON, khôi phục 1 chạm và đồng bộ ngay sang LSPosed (rất tiện khi cài lại hoặc chuyển sang bản kho LSPosed).
-- **Chỉnh cỡ hiển thị (DPI) riêng cho OriginHooks** (`75%–125%`) mà không làm thay đổi kích thước chữ toàn máy.
-- **Tự động báo khi có bản mới trên GitHub** ngay ở Trang chủ (có thể tắt/bật trong Cài đặt).
-- **Nhãn `Mới` / `Fix` thông minh**: tự động biến mất sau khi bạn bấm vào xem hoặc tùy chỉnh tính năng đó.
+- **Settings → Debug & Diagnostics *(New)***: live health check of every enabled hook via **Live Probe** + **Auto Check-in** (zero root), per-method execution **`hits`** counter, optional **Root Deep Scan** (`logcat`, LSPosed log, live PIDs, KSU/Magisk modules), and **Class Reflection Inspector** for cross-ROM / OS 5 debugging; exports a single `.txt` report ready to share directly to Telegram `@The_Doctor_N` or GitHub Issues.
+- **"Extras" Tab (Built-in Extra Hooks, Companion APKs & TempRoot Modules)**:
+  - **Built-in Extra Hook — Fake Permanent Root (KSU)** *(New)*: cosmetic Home UI spoof hiding *Jailbreak Mode* & *Custom* badges in KernelSU-family managers (`FinaSU`, `KernelSU`, `KSUNext`, `SukiSU-Ultra`, `BakaSU`, `YukiSU`, `RKSU`, `MKSU`, `WildKSU`...) while preserving Soft Reboot and locked-bootloader flash warnings.
+  - **6 bundled TempRoot modules** (`VR.ko Killer`, `ViPER4Android RE AIDL Vivo Fix`, `ViPER4Android RE HIDL Vivo Fix v2.1.2` *(New)*, `Charge Boost V2463A v3581` consolidated into one directory, `Thermal Killer v2.9.6-unlock` enhanced with `@huyzxr`, `KernelSU AntiMagica Fix`) + **GameCube Unlock** download.
+- **Backup & Restore Configuration (JSON)**, **Per-App Display Scale (`75%–125%`)**, **Built-in GitHub Update Checker**, and **12 UI languages**.
 
-## Cách cài đặt & sử dụng
+## Quick Setup
 
-> **Lưu ý khi nâng cấp từ bản `v3.1.0-beta` trở về trước**: Từ bản `v3.1.1`, tên gói ứng dụng đã đổi sang `io.github.doctor1911.originhooks` và dùng khóa ký cố định để phát hành trên kho LSPosed. Hãy vào **Cài đặt → Sao lưu & Khôi phục** trên bản `v3.1.0-beta` để xuất tệp JSON, gỡ bản cũ, cài bản mới, bật lại trong LSPosed rồi **Khôi phục** tệp JSON chỉ với 1 chạm.
+1. Install the latest APK from **[Releases](https://github.com/Doctor1911/OriginHooks/releases)**.
+2. Enable **OriginHooks** in **LSPosed** with its recommended scopes (also check `com.vivo.musicwidgetmix` for Music Island, `com.vivo.gamecube` for ROG HUD, `com.android.packageinstaller` for Clean Stock Installer; **leave GMS unchecked** to keep Play Integrity).
+3. Reboot (or **Soft Reboot**) once.
+4. Open **OriginHooks** → **Features** tab → toggle what you need and tap any feature name to customize it.
 
-1. Tải và cài đặt file APK mới nhất tại mục **[Releases](https://github.com/Doctor1911/OriginHooks/releases)**.
-2. Mở **LSPosed**, bật **OriginHooks** và giữ nguyên các ứng dụng được chọn sẵn (tích thêm `com.vivo.musicwidgetmix` nếu dùng Đảo nhạc và `com.vivo.gamecube` nếu dùng Thông tin thời gian thực ROG; **không cần tích Dịch vụ Google Play / GMS** để giữ Play Integrity).
-3. Khởi động lại máy (hoặc **Khởi động lại mềm**) một lần.
-4. Mở **OriginHooks** → chọn tab **Tính năng** → bật công tắc và chạm vào tên tính năng để tùy chỉnh chi tiết.
+## Credits
 
-## Cảm ơn & Nguồn tham khảo
+- **[OriginCTS](https://github.com/bonelag/origincts)** (bonelag) · **NeOrigin** (nefanizzz) · **DynamicAperture** · **MiCTS** · **FCMFix** · **FuckWB** · **Vivo Tool** · **Mooga**
+- **[@huyzxr](https://github.com/huyzxr/vivo-iqoo-thermal-killer)** — Thermal Killer `v2.9.6-unlock` improvements
+- **[ViPERFX_RE](https://github.com/likelikeslike/ViPERFX_RE)** · **[Miuix](https://github.com/compose-miuix-ui/miuix)** (YuKongA) · **[DexKit](https://github.com/LuckyPray/DexKit)** (LuckyPray)
 
-OriginHooks được phát triển và tổng hợp ý tưởng từ nhiều dự án cộng đồng tuyệt vời:
-- **[OriginCTS](https://github.com/bonelag/origincts)** (bonelag) — Circle to Search & dịch trực tiếp
-- **NeOrigin** (nefanizzz) — Hỗ trợ Đảo Nguyên Tử & trình phát nhạc bên thứ 3
-- **DynamicAperture** — Ý tưởng mã OTP 1 chạm trên Đảo
-- **MiCTS**, **FCMFix**, **FuckWB**, **Vivo Tool**, **Mooga**
-- **[Miuix](https://github.com/compose-miuix-ui/miuix)** (YuKongA), **[DexKit](https://github.com/LuckyPray/DexKit)** (LuckyPray)
+## Author & Contributors
 
-## Tác giả & Đóng góp
-
-- **Tác giả**: Đoctor ([@The_Doctor_N](https://t.me/The_Doctor_N))
-- **Đồng phát triển**: Antigravity AI (Google DeepMind)
-- **Trang dự án**: [https://github.com/Doctor1911/OriginHooks](https://github.com/Doctor1911/OriginHooks)
+- **Author**: Đoctor ([@The_Doctor_N](https://t.me/The_Doctor_N))
+- **Co-developer**: Antigravity AI (Google DeepMind)
+- **Repository**: [https://github.com/Doctor1911/OriginHooks](https://github.com/Doctor1911/OriginHooks)
